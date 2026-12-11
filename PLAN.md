@@ -3,6 +3,11 @@
 Wand Quest is a browser game for a 7-year-old boy: an original wizard RPG (in the genre of Prodigy, with no copied characters, art or names) that teaches English reading and math.
 Repo: https://github.com/YANG-DB/prodigygame (public). Work folder: `/Volumes/X9 Pro/projects/protegy`.
 
+## Reference material (from the parent)
+Use these only for genre feel, pacing and how the gameplay works: battle flow, the world map, menus and how rewards feel. Wand Quest stays original. Do **not** copy any characters, art, names, music, levels or the look of a specific screen.
+- Old Prodigy build 3-15-3: https://daboss7173.github.io/oldprodigy/3-15-3/
+- Old Prodigy version picker: https://daboss7173.github.io/oldprodigy/select/
+
 ## What the parent asked for (all requests so far)
 1. A super-gamified HTML game in the style of Prodigy. Reading level: short stories. Math: adding and taking away within 20, adaptive. Theme: wizards and magic. Extras: read-aloud voice, saved progress, shop and avatar.
 2. The child chooses his character, magic skills (element), outfit, magic tools, type of battle, quests and enemies.
